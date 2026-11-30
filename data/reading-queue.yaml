@@ -1,50 +1,30 @@
 items:
   - date: 2026-11-29
-    link: "https://abcnews.com/Business/wireStory/tiny-caribbean-island-turns-bitcoin-tycoon-save-economy-138516882"
-    title: "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy"
-    note: "A Belgian right-wing crypto investor may be allowed to lease nearly 12% of the Caribbean island of Nevis and set up a libertarian “special economic zone” there. “The territory would be tax-free and have its own civil code,” AP reports.\n\nThe Brussels Times previously reported that he “wants to establish his own state modelled on Dubai or Monaco.”\n\nThis is the sort of thing MAGA-aligned Silicon Valley ideologues have been dreaming of for at least a decade now, with echoes of Balaji Srinivasan’s “network state.”"
-    source: "Substack Note"
-    publish: false
-  - date: 2026-11-23
-    link: https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/
-    title: Trump reportedly called into Nvidia board meeting to advocate for Huang's return
-    note: 'This story just keeps getting worse and worse: "''I spoke to them, let me put it that way… And I convinced them,'' the president told CNBC."'
-    source: Bluesky
-    publish: false
-  - date: 2026-11-21
-    link: https://youtu.be/iHDNxZF7LRw?is=QDm6lmngMVTFXeBR
-    title: ONCE UPON A TIME IN THE MIDDLE EAST | Trailer | Starring Shen Teng | In Theaters October 9
-    note: 'On my watchlist: Once Upon a Time in the Middle East (2026), about a chef who leaves China to work at a struggling restaurant in a lightly fictionalized version of Iraq, only to get caught up in an ill-conceived invasion. It doesn’t look like a terribly subtle film, but it’s interesting to see familiar events from unfamiliar vantage points.'
-    source: Substack Note
-    publish: false
-  - date: 2026-11-18
-    link: https://youtu.be/owCXOqxiwbo?is=4vThaaSWnljnpyyM
-    title: Mr Charm
+    link: https://abcnews.com/Business/wireStory/tiny-caribbean-island-turns-bitcoin-tycoon-save-economy-138516882
+    title: Tiny Caribbean island turns to Bitcoin tycoon to help save its economy
     note: |-
-      Even the Stones have taken a jab at oligarchic power in space:
+      A Belgian right-wing crypto investor may be allowed to lease nearly 12% of the Caribbean island of Nevis and set up a libertarian “special economic zone” there. “The territory would be tax-free and have its own civil code,” AP reports.
 
-      “And who would take you into space? Who would you really trust? Is it Boeing, is it NASA, is it mad mogul Mr. Musk?”
+      The Brussels Times previously reported that he “wants to establish his own state modelled on Dubai or Monaco.”
 
-      (Oddly, Jagger has since called it a “sidewinding compliment”—which it clearly isn’t.)
+      This is the sort of thing MAGA-aligned Silicon Valley ideologues have been dreaming of for at least a decade now, with echoes of Balaji Srinivasan’s “network state.”
     source: Substack Note
-    publish: false
+    publish: true
   - date: 2026-11-16
     link: https://www.reuters.com/business/finance/bloomberg-two-trading-firms-agree-pay-trumps-truth-social-faster-access-2026-10-29/
     title: 'EXCLUSIVE: Bloomberg, trading firms to pay Trump for faster Truth Social access, sources say'
     note: 'Paying for a 50ms head start on Trump’s Truths: “Truth Social…has signed up news and data provider Bloomberg and two Wall Street firms for faster access to the president’s posts, which it sells for up to $100,000 a month, according to people with direct knowledge of the matter.” (Reuters, Oct. 29)'
     source: Bluesky
-    publish: false
+    publish: true
   - date: 2026-11-15
     link: https://www.derstandard.at/story/3000000347232/oesterreichischer-geschichtsprofessor-beklagt-in-blog-propaganda-maschinerie-zu-gedenken-nach-1945
     title: Österreichischer Geschichtsprofessor beklagt in Blog "Propaganda-Maschinerie" zu Gedenken nach 1945
     note: |-
       A professor of history at the University of Bergen (UiB) in Norway, Stephan Sander-Faes, has posted comments on his pseudonymous Substack denying that the Nazis operated extermination camps, as reported by the Austrian newspaper Der Standard and the Norwegian higher-education outlet Khrono.
 
-      Responding to Sander-Faes’s claims that his remarks were taken out of context and that he was publishing in a private capacity, two UiB professors point out that “it is not possible to maintain any meaningful distinction between what a history professor publicly states on this subject as a private individual and what they are expected to uphold as a scholar and representative of the academic community and institution of which they are a part.”
-
       No trivialization or denial of the Holocaust should go unanswered.
     source: Substack Note
-    publish: false
+    publish: true
   - date: 2026-11-13
     link: https://www.bloomberg.com/graphics/2026-spacex-starship-rocket-future/?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDYwMDM4OCwiZXhwIjoxNzk1MjA1MTg4LCJhcnRpY2xlSWQiOiJUT0cwNk5SS1YyVTUwMCIsImJjb25uZWN0SWQiOiJCOTFDOTAxQkI4MTk0NTA4OEM3NDA1RTk3N0FCRDE2NSJ9.lvc4HlhI4ZN3l1yxrm3zj4qCnB64a6btz_ExzcObAzI
     title: SpaceX’s Future Hinges on Starship. Can It Deliver?
