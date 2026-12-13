@@ -1,4 +1,10 @@
 items:
+  - date: 2026-12-12
+    link: "https://www.nytimes.com/2026/12/09/special-series/long-covid-scientific-answers.html?unlocked_article_code=1.XVE.y0mQ.Cy2gaN6LZnV5&smid=nytcore-ios-share"
+    title: "The Mystery of Long Covid Is Beginning to Unravel (Gift Article)"
+    note: "Reducing Long Covid to “just anxiety” or psychosomatic illness was one of the pandemic’s ugliest ideological moves, strangely incurious and unscientific."
+    source: "Substack Note"
+    publish: false
   - date: 2026-12-10
     link: "https://www.reuters.com/world/china/uaes-nusseibeh-gains-ground-race-become-un-chief-despite-sudan-concerns-2026-12-09/"
     title: "UAE's Nusseibeh gains ground in race to become UN chief despite Sudan concerns"
