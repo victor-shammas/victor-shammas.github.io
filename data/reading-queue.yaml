@@ -1,4 +1,10 @@
 items:
+  - date: 2026-12-16
+    link: "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame"
+    title: "New Israeli foreign minister promises to crack down on settler violence"
+    note: "The EU’s top diplomat Kaja Kallas couldn’t wait to normalize relations with Israel’s new government, which appears eager to rebrand the country while likely leaving its machinery of occupation largely unchanged. Meanwhile, 1.4 million Palestinians still live in tents in Gaza as winter rains flood their camps—last week, an 11-day-old baby died of hypothermia."
+    source: "Substack Note"
+    publish: false
   - date: 2026-12-12
     link: "https://www.nytimes.com/2026/12/09/special-series/long-covid-scientific-answers.html?unlocked_article_code=1.XVE.y0mQ.Cy2gaN6LZnV5&smid=nytcore-ios-share"
     title: "The Mystery of Long Covid Is Beginning to Unravel (Gift Article)"
